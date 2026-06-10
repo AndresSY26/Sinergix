@@ -1,0 +1,6 @@
+{
+  "name": "Sinergix",
+  "description": "Una tienda virtual moderna con pasarela de pago y panel de administración para gestionar stock e inventario en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
